@@ -6,9 +6,6 @@ Winner: 🥇 **1st Place, 2024 CMMC Tundra Hackathon**
 
 ---
 
-
----
-
 ## 🧭 Overview
 
 Only 10% of blind children in Canada learn to read braille, and braille literacy resources across the country remain chronically underfunded. RaspBraille tackles this problem at its root: instead of treating braille as a specialized tool used only by people who are blind, it puts a fully braille-labeled calculator into ordinary classrooms, where sighted and sight-impaired students use the exact same device side by side.
