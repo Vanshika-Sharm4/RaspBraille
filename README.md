@@ -1,8 +1,94 @@
-# RaspBraille
-The RaspBraille project uses a braille calculator in order to seamlessly incorporate the use of the braille language in day to day life. This is a braille calculator that not only provides aid for kids with sight loss - but teaches their peers how to accommodate for them by being able to understand the same language.
+# 🧮 RaspBraille
 
-The proposal for this product follows a five-step process that ensures direct change to the country while delivering a substantial impact. First step is, to produce the braille calculator in bulk quantities. Second step is, to transport these tools to education facilities across the country with the help of provincial school divisions, so that the accessibility increases by becoming available in each province. Third step is, to ensure that after the pilot phase of the project, the profitability factor goes away, and all proceeds go to charities that aid the day to day lives of blind Canadians. Fourth step is, to turn the production of the calculators to be even more accessible, by having schools to be able to produce them in house. Fifth step is, to see Canada grow into an even more diverse society that includes people helping each other - starting from the younger generation. The pilot design of the calculator has been drafted out (in the draft the first key is in braille but in the final product all keys will be in braille, the model is a representation of the concept – it has been modeled using a drafting software known as OnShape). Using the model, the product can come into production quickly, completing step one. By using 3D printers, filament will be the primary material used to build the body and parts for the calculator, making it easy and lightweight to transport, completing step two. The end goal is for this project to be non-profit, therefore any money made off of it will be donated to facilities like the CNIB to continue the aid of Canadians with sight loss. The cost-effectiveness of the project comes from the use of 3D printers, basic filament for these is quite affordable ranging $20 - $30 9 . Ideally, in the beginning of the project the funding for the calculators will be federally provided, and when sold in bulk – at low costs considering the cheap materials - the money can be put back into the project. Slowly to phase out the profitability factor, a portion of the proceeds will go towards charities that help Canadians with sight loss, such as Fighting Blindness Canada 10 . Therefore, completing the third step. Additionally, a way this both makes the tool easy and quick is, after the first run of distribution of this product, it can be made fully in house at schools across the country since it uses 3D printers, which many education facilities have at their disposal already, increasing its accessibility. Using these five steps, the production and end result of the impact of this simple yet effective calculator will be substantial. The logistics for this braille calculator prove that this is a feasible and effective way to make fast change in the country.
+**A fully braille-integrated calculator designed to build accessibility and literacy for Canadians with sight loss — while teaching sighted peers to read braille too.**
 
-The impact this tool strives to create is a Canadian society which values the diversity of all of its members and celebrates the learnings they all have to offer. The RaspBraille project aims to create a future for Canadians with vision disabilities that is filled with people that give attention and care towards them, people who are able to communicate with them. The staircase of the braille language in Canada starts with climbing the first step of being exposed to the language. By having kids across the country learn to appreciate and normalize this tool, it can lead to a change in attitude towards braille all across the country.
+Winner: 🥇 **1st Place, 2024 CMMC Tundra Hackathon**
 
-To combat the large amount of inaccessibility faced by people with sight loss, a braille calculator known as the Raspbraille project aims to solve the lack of education in Canadian communities by exposing the youth and general public to the braille language. This will then launch more and more people to learn braille and be able to communicate with the vision impaired people in their life. It will lead to a diversified Canadian education system which will prevent Canadians with sight loss from feeling alienated in their own community.
+---
+
+## 🖼️ Preview
+
+**Top-down CAD view — full keypad layout**
+![RaspBraille top view](./screenshots/onshape-top-view.png)
+
+**Isometric CAD view**
+![RaspBraille isometric view](./screenshots/onshape-iso-view.png)
+
+---
+
+## 🧭 Overview
+
+Only 10% of blind children in Canada learn to read braille, and braille literacy resources across the country remain chronically underfunded. RaspBraille tackles this problem at its root: instead of treating braille as a specialized tool used only by people who are blind, it puts a fully braille-labeled calculator into ordinary classrooms, where sighted and sight-impaired students use the exact same device side by side.
+
+Every key on the calculator, numbers, operators, and functions, is modeled and labeled in braille. By embedding braille into a tool students already use daily, the project turns literacy exposure into something incidental and normalized rather than a separate, siloed lesson, while giving students with sight loss a tool built for them from the ground up.
+
+The project was designed and modeled in OnShape, then presented as a working prototype and formal project proposal at the 2024 CMMC Tundra Hackathon, where it won 1st place.
+
+---
+
+## ✨ What the Project Includes
+
+- 🧮 **Full CAD model** of a braille-integrated calculator, designed key-by-key in OnShape
+- 🔠 **Braille-labeled keypad** covering all digits, operators, and function keys
+- 📄 **A formal project proposal** outlining the social problem, target impact, and a five-step real-world rollout plan
+- 🏆 **Hackathon-validated concept** — presented to and judged by a panel at CMMC Tundra Hackathon 2024
+
+---
+
+## 🛠️ Tools & Skills Used
+
+| Area | Tools / Skills |
+|---|---|
+| **CAD / Mechanical Design** | OnShape (parametric modeling, sketches, extrudes, fillets) |
+| **Manufacturing Planning** | 3D printing / filament-based production feasibility |
+| **Technical Documentation** | Formal project proposal writing, research & citation |
+| **Presentation** | Live pitch to a judging panel |
+
+---
+
+## 🏗️ Design Process
+
+The calculator was modeled entirely in OnShape using a parametric, feature-based workflow: base body sketches, extrusions for the housing and keys, and fillets for a rounded, ergonomic form factor. Each key was individually sketched and labeled with its corresponding braille pattern, from the digits 0–9 to operators like add, subtract, multiply, divide, and the "AC" clear function, so the design doubles as a literal braille reference chart.
+
+The prototype was designed to be manufactured using standard 3D-printing filament, chosen specifically for its low cost (roughly $20–30 CAD per spool) and accessibility, since the long-term rollout plan depends on schools eventually being able to produce units in-house.
+
+---
+
+## 🗺️ Real-World Rollout Plan
+
+RaspBraille was designed as more than a prototype, it came with a full five-step plan for scaling into real classrooms:
+
+1. **Produce** the braille calculator in bulk quantities
+2. **Distribute** units to education facilities across Canada via provincial school divisions
+3. **Transition to non-profit** — after the pilot phase, proceeds go to charities supporting Canadians with sight loss (e.g. Fighting Blindness Canada)
+4. **Decentralize production** — enable schools to 3D-print units in-house, since many already own the equipment
+5. **Scale impact** — grow braille literacy and accessibility awareness starting with the youngest generation
+
+---
+
+## 🧠 Skills Demonstrated
+
+- **Parametric CAD modeling** — translated an abstract accessibility problem into a precise, manufacturable physical design
+- **Design for manufacturability** — chose materials and a production method (3D-printed filament) explicitly for low cost and scalability
+- **Research-driven problem framing** — grounded the entire proposal in cited statistics and real accessibility gaps (CNIB, Braille Literacy Canada)
+- **Technical writing & pitching** — authored a formal, cited project proposal and presented the concept to a judging panel under competition constraints
+- **Social-impact engineering** — designed a product where technical decisions (cost, materials, distribution) were driven by real-world accessibility and equity goals, not just functionality
+
+---
+
+## 📄 Project Proposal
+
+The full project proposal, covering the accessibility problem being solved, the five-step distribution plan, and supporting research, is included in this repo: [`Vanshika Sharma - Project Proposal Essay.pdf`](./Vanshika%20Sharma%20-%20Project%20Proposal%20Essay.pdf)
+
+---
+
+## 👤 Author
+
+**Vanshika Sharma**
+[LinkedIn](https://www.linkedin.com/in/vanshikasharm4) · [GitHub](https://github.com/Vanshika-Sharm4)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file for details.
