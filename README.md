@@ -77,8 +77,3 @@ The full project proposal, covering the accessibility problem being solved, the 
 **Vanshika Sharma**
 [LinkedIn](https://www.linkedin.com/in/vanshikasharm4) · [GitHub](https://github.com/Vanshika-Sharm4)
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file for details.
