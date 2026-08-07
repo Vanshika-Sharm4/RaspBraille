@@ -9,10 +9,12 @@ Winner: 🥇 **1st Place, 2024 CMMC Tundra Hackathon**
 ## 🖼️ Preview
 
 **Top-down CAD view — full keypad layout**
-![RaspBraille top view](./screenshots/onshape-top-view.png)
+![RaspBraille top view](<img width="2940" height="1679" alt="image" src="https://github.com/user-attachments/assets/2508db5e-92aa-415f-9309-1643b2e67e9b" />
+)
 
 **Isometric CAD view**
-![RaspBraille isometric view](./screenshots/onshape-iso-view.png)
+![RaspBraille isometric view](<img width="2940" height="1674" alt="image" src="https://github.com/user-attachments/assets/bf4adf16-5855-45b4-92f2-7566fdcf20cb" />
+)
 
 ---
 
